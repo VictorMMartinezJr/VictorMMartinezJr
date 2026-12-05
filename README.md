@@ -1,29 +1,33 @@
-### Hey there 👋 I'm Victor!
-🧑🏻‍💻 **Software Engineer | Full Stack Developer**
+# Hey there 👋 I'm Victor!
 
-🥉 **2026 SkillsUSA National Bronze Medalist in Computer Programming**
-🥇 **2026 SkillsUSA Georgia State Champion in Computer Programming**
+📊 **Data Engineer | ETL Pipelines, Data Modeling & Analytics**
 
-🎓 **AAS in Computer Programming @ Gwinnett Technical College (4.0 GPA)**
-📚 **BS in Computer Science @ Kennesaw State University (In Progress / 4.0 GPA)**
+🥉 **2026 SkillsUSA National Bronze Medalist** in Computer Programming & 🥇 **2026 SkillsUSA Georgia State Champion** in Computer Programming 
+🎓 **AAS in Computer Programming** @ Gwinnett Technical College (4.0 GPA) & 📚 **BS in Computer Science** @ Kennesaw State University (In Progress / 4.0 GPA)
 
-### 🏆 Achievement Spotlight
+
+
+## 🎯 Focus 
+
+I focus on turning messy, unstructured, or operational data into clean, reliable datasets and practical analytical views. My background in computer programming and problem-solving helps me approach data work with a software and pipeline mindset—emphasizing repeatability, data hygiene, schema validation, and clear documentation.
+
+
+
+## 🏆 Achievement Spotlight
+
 * **National Bronze Medalist:** Ranked #3 in the United States (SkillsUSA 2026) out of top state champions in advanced computer programming.
-* **State Gold Medalist:** Ranked #1 in Georgia (SkillsUSA 2026) for enterprise-level Java development. 
+* **State Gold Medalist:** Ranked #1 in Georgia (SkillsUSA 2026) for enterprise-level Java development.
 * **Academic Excellence:** Maintaining a 4.0 GPA across Associate (Gwinnett Tech) and Bachelor's (KSU) studies.
 
-# 💻 Tech Stack
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+
+
+## 🛠️ Tech Stack
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
